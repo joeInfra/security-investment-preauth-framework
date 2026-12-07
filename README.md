@@ -7,6 +7,7 @@
 技術の手順ではなく、決裁規程・予算・調達の設計を扱います。
 
 - 本文：[FRAMEWORK.md](FRAMEWORK.md)
+- 紹介記事（note）：https://note.com/joeinfra/n/n840ba9940dca
 - 状態：v0.2（ドラフト）。判定の目安や金額は仮置きです
 
 ## 構成
