@@ -1,6 +1,6 @@
-# 事前決裁型セキュリティ投資フレームワーク v0.2
+# SIPF：事前決裁型セキュリティ投資フレームワーク v0.2
 
-Pre-Authorized Security Investment Framework（仮称）
+Security Investment Pre-authorization Framework（SIPF）
 
 版：v0.2（2026-12-08）／ライセンス：CC BY 4.0
 
@@ -307,5 +307,6 @@ NIST は 2026年10月に NIST IR 8547「Transition to Post-Quantum Cryptography 
 
 ## 変更履歴
 
+- 2026-12-08：名称を SIPF（Security Investment Pre-authorization Framework）に決定した
 - v0.2（2026-12-08）：出典を一次情報で確認した。経産省ガイドラインの該当箇所、CSF 2.0 の該当サブカテゴリ、IR 8547 最終版の期限と強度の扱いを反映した。判定表を上から照合する形に整理した。特定の組織やベンダーに依存する記述を除いた
 - v0.1（2026-12-08）：初版

@@ -1,4 +1,6 @@
-# 事前決裁型セキュリティ投資フレームワーク
+# SIPF：事前決裁型セキュリティ投資フレームワーク
+
+Security Investment Pre-authorization Framework（SIPF）
 
 情報漏洩、重大な脆弱性、暗号の移行。セキュリティの緊急投資が必要になるたびに、
 組織は「情報収集 → 上申 → 予算化 → 選定 → 導入」を一から回しています。それでは間に合いません。
@@ -39,4 +41,4 @@ Issue や Pull Request を歓迎します。特に次の点について、実務
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。出典を明記すれば、改変や商用利用を含めて自由に使えます。
 
-出典の書き方の例：「事前決裁型セキュリティ投資フレームワーク v0.2（joeInfra, CC BY 4.0） https://github.com/joeInfra/security-investment-preauth-framework」
+出典の書き方の例：「SIPF：事前決裁型セキュリティ投資フレームワーク v0.2（joeInfra, CC BY 4.0） https://github.com/joeInfra/security-investment-preauth-framework」
