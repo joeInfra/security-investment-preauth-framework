@@ -12,7 +12,7 @@ Security Investment Pre-authorization Framework（SIPF）
 - 本文：[FRAMEWORK.md](FRAMEWORK.md)
 - 導入ワークショップのキット：[workshop/](workshop/)（進め方、Excel の記入シート、事象カード、演習シナリオ、全体図）
 - 紹介記事（note）：https://note.com/joeinfra/n/n840ba9940dca
-- 状態：v0.3（ドラフト）。判定の目安や金額は仮置きです
+- 状態：v0.4（ドラフト）。判定の目安や金額は仮置きです
 
 ## 構成
 
@@ -45,4 +45,4 @@ Issue や Pull Request を歓迎します。特に次の点について、実務
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。出典を明記すれば、改変や商用利用を含めて自由に使えます。
 
-出典の書き方の例：「SIPF：事前決裁型セキュリティ投資フレームワーク v0.3（joeInfra, CC BY 4.0） https://github.com/joeInfra/security-investment-preauth-framework」
+出典の書き方の例：「SIPF：事前決裁型セキュリティ投資フレームワーク v0.4（joeInfra, CC BY 4.0） https://github.com/joeInfra/security-investment-preauth-framework」
